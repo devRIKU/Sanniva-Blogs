@@ -10,4 +10,4 @@ I've known Ayushi for ages, but she's only _recently_ become my absolute best fr
 
 We really open up to each other, sharing everything that's on our minds. And here's a fun fact: she's only 72 days younger than me – something she _absolutely_ refuses to let me forget! She also really dislikes being called a kid, but of course, I tease her about it anyway. It's all part of the fun!
 We love talking about anime, and, honestly, almost everything else (ofc other than topics that aren't really interesting).
-[[Ankush]] and I talk with her a lot, and she has a good bond with [Rishap](https://blog-sanniva.netlify.app/connection/rishap)) too. Honestly, she is an absolute core part of our group.
+[Ankush](https://blog-sanniva.netlify.app/connection/rishap) and I talk with her a lot, and she has a good bond with [Rishap](https://blog-sanniva.netlify.app/connection/rishap)) too. Honestly, she is an absolute core part of our group.
